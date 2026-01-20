@@ -18,13 +18,13 @@ import { html, css, nothing } from "lit";
 import { customElement, property } from "lit/decorators.js";
 import { markdown } from "./directives/directives.js";
 import { Root } from "./root.js";
-import { StringValue } from "../types/primitives.js";
+import { StringValue } from "@a2ui/core";
 import { classMap } from "lit/directives/class-map.js";
-import { A2uiMessageProcessor } from "../data/model-processor.js";
+import { A2uiMessageProcessor } from "@a2ui/core";
 import { styleMap } from "lit/directives/style-map.js";
 import { structuralStyles } from "./styles.js";
 import { Styles } from "../index.js";
-import { ResolvedText, Theme } from "../types/types.js";
+import { ResolvedText, Theme } from "@a2ui/core";
 
 interface HintedStyles {
   h1: Record<string, string>;

@@ -14,7 +14,7 @@
  limitations under the License.
  */
 
-import { PaletteKey, PaletteKeyVals, shades } from "../types/colors.js";
+import { PaletteKey, PaletteKeyVals, shades } from "@a2ui/core";
 import { toProp } from "./utils.js";
 
 const color = <C extends PaletteKeyVals>(src: PaletteKey<C>) =>

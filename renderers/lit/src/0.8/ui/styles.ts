@@ -15,6 +15,6 @@
  */
 
 import { unsafeCSS } from "lit";
-import { structuralStyles as unsafeStructuralStyles } from "../styles/index.js";
+import { structuralStyles as unsafeStructuralStyles } from "@a2ui/core";
 
 export const structuralStyles = unsafeCSS(unsafeStructuralStyles);
