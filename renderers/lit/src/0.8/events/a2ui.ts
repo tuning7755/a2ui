@@ -14,8 +14,8 @@
  limitations under the License.
  */
 
-import { Action } from "../types/components.js";
-import { AnyComponentNode } from "../types/types.js";
+import { Action } from "@a2ui/core";
+import { AnyComponentNode } from "@a2ui/core";
 import { BaseEventDetail } from "./base.js";
 
 type Namespace = "a2ui";

@@ -17,12 +17,12 @@
 import { html, css, nothing } from "lit";
 import { customElement, property } from "lit/decorators.js";
 import { Root } from "./root.js";
-import { StringValue } from "../types/primitives.js";
+import { StringValue } from "@a2ui/core";
 import { classMap } from "lit/directives/class-map.js";
-import { A2uiMessageProcessor } from "../data/model-processor.js";
+import { A2uiMessageProcessor } from "@a2ui/core";
 import { styleMap } from "lit/directives/style-map.js";
 import { structuralStyles } from "./styles.js";
-import { ResolvedImage } from "../types/types.js";
+import { ResolvedImage } from "@a2ui/core";
 import { Styles } from "../index.js";
 
 @customElement("a2ui-image")

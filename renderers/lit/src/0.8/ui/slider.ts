@@ -17,9 +17,9 @@
 import { html, css, nothing } from "lit";
 import { customElement, property } from "lit/decorators.js";
 import { Root } from "./root.js";
-import { NumberValue, StringValue } from "../types/primitives";
-import { ResolvedTextField } from "../types/types.js";
-import { A2uiMessageProcessor } from "../data/model-processor.js";
+import { NumberValue, StringValue } from "@a2ui/core";
+import { ResolvedTextField } from "@a2ui/core";
+import { A2uiMessageProcessor } from "@a2ui/core";
 import { classMap } from "lit/directives/class-map.js";
 import { styleMap } from "lit/directives/style-map.js";
 import { structuralStyles } from "./styles.js";
