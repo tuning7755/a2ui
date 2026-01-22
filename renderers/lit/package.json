@@ -30,7 +30,7 @@
   },
   "wireit": {
     "copy-spec": {
-      "command": "mkdir -p src/0.8/schemas && cp ../../specification/v0_8/json/*.json src/0.8/schemas",
+      "command": "bash -lc \"mkdir -p src/0.8/schemas && cp ../../specification/v0_8/json/*.json src/0.8/schemas\"",
       "files": [
         "../../specification/v0_8/json/*.json"
       ],
